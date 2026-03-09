@@ -1,0 +1,23 @@
+Data Quality Report
+
+Rows :891
+Columns :12
+
+Missing values: 
+PassengerId:0 missing ->median/mode used
+Survived:0 missing ->median/mode used
+Pclass:0 missing ->median/mode used
+Name:0 missing ->median/mode used
+Sex:0 missing ->median/mode used
+Age:177 missing ->median/mode used
+SibSp:0 missing ->median/mode used
+Parch:0 missing ->median/mode used
+Ticket:0 missing ->median/mode used
+Fare:0 missing ->median/mode used
+Cabin:687 missing ->median/mode used
+Embarked:2 missing ->median/mode used
+
+ Duplicated Removed :0
+Outliers Removed:45
+
+ Final Data Quality Score : 35.56/100
