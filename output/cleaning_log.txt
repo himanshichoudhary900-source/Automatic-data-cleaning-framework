@@ -1,0 +1,12 @@
+PassengerId ->mean imputation
+Survived ->mean imputation
+Pclass ->mean imputation
+Name->mode imputation
+Sex->mode imputation
+Age->Median imputation
+SibSp ->mean imputation
+Parch ->mean imputation
+Ticket->mode imputation
+Fare ->mean imputation
+Cabin->dropped (high missing values)
+Embarked->mode imputation
