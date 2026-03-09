@@ -21,3 +21,20 @@ Embarked:2 missing ->median/mode used
 Outliers Removed:45
 
  Final Data Quality Score : 35.56/100
+
+ validation results :
+Remaining Missing Values: 0
+Duplicate Rows After Cleaning: 0
+Final Rows: 846
+Final Columns: 11
+
+ Consistency Issues:
+
+Skewed Columns:
+SibSp
+Parch
+Fare
+
+ Removed Low Variance Columns:
+
+ Removed Constant Columns:
